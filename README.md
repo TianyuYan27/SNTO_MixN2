@@ -5,4 +5,8 @@ The file `Simulation.R` contains the numerical simulation procedures for Bivaria
 # Usage
 We provide The_Proposed_Method.R which can be directly used to implement the algorithm from the aforementioned paper and automatically loads the `Function.R` file containing all necessary simulation functions.
 # Reference
-If you find this work useful, please cite our paper: *Statistical Inference for Bivariate Two-Component Normal Mixtures: Characterization of Representative Points and Efficient Parameter Estimation*. Thank you.
+If you find our work helpful for your research, please cite our paper as follows. Thank you!
+
+APA Citation:
+
+Yan, T.-Y., Fang, K.-T., Yin, H., & Lin, Y.-X. (2027). Statistical inference for bivariate two-component normal mixtures: Characterization of representative points and efficient parameter estimation. Journal of Multivariate Analysis, 217, Article 105693. https://doi.org/10.1016/j.jmva.2026.105693
